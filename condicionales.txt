@@ -1,0 +1,11 @@
+¿Qué es un condicional?
+
+Un condicional es una estructura que permite tomar decisiones según se cumpla o no una condición.
+
+¿Para qué sirve?
+
+Sirve para ejecutar diferentes acciones dependiendo de una condición.
+
+Situación cotidiana:
+
+Si está lloviendo, llevo un paraguas. Si no está lloviendo, salgo sin él.
