@@ -1,0 +1,13 @@
+¿Qué es un prompt?
+
+Un prompt es una instrucción o pregunta que se le da a una inteligencia artificial para obtener una respuesta.
+
+¿Por qué es importante escribir buenos prompts?
+
+Porque ayuda a obtener respuestas más claras, precisas y útiles.
+
+Tres recomendaciones para crear mejores prompts:
+
+1. Escribir instrucciones claras y específicas.
+2. Dar suficiente contexto.
+3. Indicar el formato de la respuesta esperada.
