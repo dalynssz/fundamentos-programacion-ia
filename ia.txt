@@ -1,0 +1,19 @@
+¿Qué es la inteligencia artificial?
+
+La inteligencia artificial es una tecnología que permite a las máquinas aprender, analizar información y realizar tareas que normalmente requieren inteligencia humana.
+
+¿Cómo puede ayudar a un desarrollador?
+
+Puede ayudar a generar código, detectar errores, explicar conceptos y aumentar la productividad.
+
+¿Cuáles son sus ventajas y limitaciones?
+
+Ventajas:
+- Ahorra tiempo.
+- Automatiza tareas.
+- Facilita el aprendizaje.
+
+Limitaciones:
+- Puede cometer errores.
+- Depende de la calidad de la información recibida.
+- No reemplaza el criterio humano.
