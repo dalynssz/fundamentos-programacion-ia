@@ -1,0 +1,13 @@
+¿Qué es una variable?
+
+Una variable es un espacio en la memoria donde se almacena un dato que puede cambiar durante la ejecución de un programa.
+
+¿Para qué se utilizan las variables?
+
+Se utilizan para guardar información que será utilizada o modificada por un programa.
+
+Tres ejemplos de información que puede almacenar una variable:
+
+1. El nombre de una persona.
+2. La edad de un usuario.
+3. La calificación de un estudiante.
